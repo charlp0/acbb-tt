@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T15:35:23.834456+00:00",
+ "built": "2026-11-28T18:52:50.673289+00:00",
  "division": "L08_R3 Messieurs phase 1 Poule 1",
  "D1": "263434",
  "organisme": "16",
@@ -12,14 +12,23 @@
      "poule": 1,
      "clt": 1,
      "equipe": "BOULOGNE BILLANCOURT 5",
-     "pts": 15,
-     "joue": 5,
+     "pts": 16,
+     "joue": 6,
      "numero": "08920049",
      "dept": "92"
     },
     {
      "poule": 1,
      "clt": 2,
+     "equipe": "PING PARIS 14 1",
+     "pts": 14,
+     "joue": 6,
+     "numero": "08751456",
+     "dept": "75"
+    },
+    {
+     "poule": 1,
+     "clt": 3,
      "equipe": "VINCENNOIS TT 2",
      "pts": 13,
      "joue": 5,
@@ -28,21 +37,12 @@
     },
     {
      "poule": 1,
-     "clt": 3,
+     "clt": 4,
      "equipe": "VITRY ES 1",
      "pts": 13,
      "joue": 5,
      "numero": "08940448",
      "dept": "94"
-    },
-    {
-     "poule": 1,
-     "clt": 4,
-     "equipe": "PING PARIS 14 1",
-     "pts": 11,
-     "joue": 5,
-     "numero": "08751456",
-     "dept": "75"
     },
     {
      "poule": 1,
@@ -258,7 +258,9 @@
      "j": 6,
      "a": "PING PARIS 14 1",
      "b": "BOULOGNE BILLANCOURT 5",
-     "date": "28/11/2026"
+     "date": "28/11/2026",
+     "wa": 10,
+     "wb": 4
     },
     {
      "j": 6,
@@ -893,6 +895,15 @@
     {
      "poule": 4,
      "clt": 3,
+     "equipe": "PARIS SP20 TT 3",
+     "pts": 12,
+     "joue": 5,
+     "numero": "08751061",
+     "dept": "75"
+    },
+    {
+     "poule": 4,
+     "clt": 4,
      "equipe": "NOISY LE GRAND 6",
      "pts": 11,
      "joue": 5,
@@ -901,7 +912,7 @@
     },
     {
      "poule": 4,
-     "clt": 4,
+     "clt": 5,
      "equipe": "OZOIR AP 1",
      "pts": 9,
      "joue": 5,
@@ -910,19 +921,10 @@
     },
     {
      "poule": 4,
-     "clt": 5,
-     "equipe": "PARIS SP20 TT 3",
-     "pts": 9,
-     "joue": 4,
-     "numero": "08751061",
-     "dept": "75"
-    },
-    {
-     "poule": 4,
      "clt": 6,
      "equipe": "ADAMOIS TT 1",
-     "pts": 8,
-     "joue": 4,
+     "pts": 9,
+     "joue": 5,
      "numero": "08951458",
      "dept": "95"
     },
@@ -958,7 +960,9 @@
      "j": 1,
      "a": "PARIS SP20 TT 3",
      "b": "ADAMOIS TT 1",
-     "date": "28/11/2026"
+     "date": "28/11/2026",
+     "wa": 8,
+     "wb": 6
     },
     {
      "j": 1,
