@@ -1182,7 +1182,10 @@
      "j": 7,
      "date": "12/12/2026",
      "dom": false,
-     "opp": "MONTMAGNY-GROSLAY 1"
+     "opp": "MONTMAGNY-GROSLAY 1",
+     "venue": "Complexe Alain Mimoun (derrière le lycée Camille Saint-Saëns), 1 Sentier de la Planté des Champs 95360 MONTMAGNY",
+     "salle": "Complexe Alain Mimoun",
+     "note": "Changement de salle demande FFTT n°23078 (Roger Donnet indisponible), confirmé par Montmagny-Groslay le 30/11/2026"
     }
    ]
   },
