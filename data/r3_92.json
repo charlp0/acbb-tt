@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T15:44:08.503832+00:00",
+ "built": "2026-12-05T19:21:03.107231+00:00",
  "division": "L08_R3 Messieurs phase 1 Poule 1",
  "D1": "263434",
  "organisme": "16",
@@ -11,6 +11,15 @@
     {
      "poule": 1,
      "clt": 1,
+     "equipe": "VINCENNOIS TT 2",
+     "pts": 16,
+     "joue": 6,
+     "numero": "08940096",
+     "dept": "94"
+    },
+    {
+     "poule": 1,
+     "clt": 2,
      "equipe": "BOULOGNE BILLANCOURT 5",
      "pts": 16,
      "joue": 6,
@@ -19,7 +28,16 @@
     },
     {
      "poule": 1,
-     "clt": 2,
+     "clt": 3,
+     "equipe": "VITRY ES 1",
+     "pts": 16,
+     "joue": 6,
+     "numero": "08940448",
+     "dept": "94"
+    },
+    {
+     "poule": 1,
+     "clt": 4,
      "equipe": "PING PARIS 14 1",
      "pts": 14,
      "joue": 6,
@@ -28,55 +46,37 @@
     },
     {
      "poule": 1,
-     "clt": 3,
-     "equipe": "VINCENNOIS TT 2",
-     "pts": 13,
-     "joue": 5,
-     "numero": "08940096",
-     "dept": "94"
-    },
-    {
-     "poule": 1,
-     "clt": 4,
-     "equipe": "VITRY ES 1",
-     "pts": 13,
-     "joue": 5,
-     "numero": "08940448",
-     "dept": "94"
-    },
-    {
-     "poule": 1,
      "clt": 5,
      "equipe": "PONTAULT UMS TT 5",
-     "pts": 11,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08771170",
      "dept": "77"
     },
     {
      "poule": 1,
      "clt": 6,
-     "equipe": "PARIS US 2 1",
-     "pts": 7,
-     "joue": 5,
-     "numero": "08751249",
+     "equipe": "ATT XV 1",
+     "pts": 8,
+     "joue": 6,
+     "numero": "08751260",
      "dept": "75"
     },
     {
      "poule": 1,
      "clt": 7,
-     "equipe": "ATT XV 1",
-     "pts": 5,
-     "joue": 5,
-     "numero": "08751260",
+     "equipe": "PARIS US 2 1",
+     "pts": 8,
+     "joue": 6,
+     "numero": "08751249",
      "dept": "75"
     },
     {
      "poule": 1,
      "clt": 8,
      "equipe": "STAINS ES-PIERREFITTE AS 1",
-     "pts": 5,
-     "joue": 5,
+     "pts": 6,
+     "joue": 6,
      "numero": "08931032",
      "dept": "93"
     }
@@ -246,13 +246,17 @@
      "j": 6,
      "a": "VITRY ES 1",
      "b": "PARIS US 2 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 8,
+     "wb": 6
     },
     {
      "j": 6,
      "a": "ATT XV 1",
      "b": "STAINS ES-PIERREFITTE AS 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 27,
+     "wb": 11
     },
     {
      "j": 6,
@@ -266,7 +270,9 @@
      "j": 6,
      "a": "VINCENNOIS TT 2",
      "b": "PONTAULT UMS TT 5",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 12,
+     "wb": 2
     },
     {
      "j": 7,
@@ -310,15 +316,42 @@
     {
      "poule": 2,
      "clt": 2,
+     "equipe": "FRANCONVILLE 1",
+     "pts": 14,
+     "joue": 6,
+     "numero": "08950103",
+     "dept": "95"
+    },
+    {
+     "poule": 2,
+     "clt": 3,
      "equipe": "CLAMART CSM 3",
-     "pts": 12,
-     "joue": 5,
+     "pts": 13,
+     "joue": 6,
      "numero": "08920111",
      "dept": "92"
     },
     {
      "poule": 2,
-     "clt": 3,
+     "clt": 4,
+     "equipe": "RUEIL ATHLETIC 5",
+     "pts": 13,
+     "joue": 6,
+     "numero": "08920309",
+     "dept": "92"
+    },
+    {
+     "poule": 2,
+     "clt": 5,
+     "equipe": "CSMF PARIS TT 1",
+     "pts": 12,
+     "joue": 6,
+     "numero": "08750007",
+     "dept": "75"
+    },
+    {
+     "poule": 2,
+     "clt": 6,
      "equipe": "MONTMAGNY-GROSLAY 2",
      "pts": 11,
      "joue": 5,
@@ -327,37 +360,10 @@
     },
     {
      "poule": 2,
-     "clt": 4,
-     "equipe": "FRANCONVILLE 1",
-     "pts": 11,
-     "joue": 5,
-     "numero": "08950103",
-     "dept": "95"
-    },
-    {
-     "poule": 2,
-     "clt": 5,
-     "equipe": "RUEIL ATHLETIC 5",
-     "pts": 10,
-     "joue": 5,
-     "numero": "08920309",
-     "dept": "92"
-    },
-    {
-     "poule": 2,
-     "clt": 6,
-     "equipe": "CSMF PARIS TT 1",
-     "pts": 9,
-     "joue": 5,
-     "numero": "08750007",
-     "dept": "75"
-    },
-    {
-     "poule": 2,
      "clt": 7,
      "equipe": "CRETEIL USTT 3",
-     "pts": 7,
-     "joue": 5,
+     "pts": 8,
+     "joue": 6,
      "numero": "08940655",
      "dept": "94"
     },
@@ -365,8 +371,8 @@
      "poule": 2,
      "clt": 8,
      "equipe": "BOIS D ARCY AS 1",
-     "pts": 5,
-     "joue": 5,
+     "pts": 6,
+     "joue": 6,
      "numero": "08780447",
      "dept": "78"
     }
@@ -536,13 +542,17 @@
      "j": 6,
      "a": "CSMF PARIS TT 1",
      "b": "BOIS D ARCY AS 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 14,
+     "wb": 0
     },
     {
      "j": 6,
      "a": "CLAMART CSM 3",
      "b": "FRANCONVILLE 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 5,
+     "wb": 9
     },
     {
      "j": 6,
@@ -554,7 +564,9 @@
      "j": 6,
      "a": "CRETEIL USTT 3",
      "b": "RUEIL ATHLETIC 5",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 5,
+     "wb": 9
     },
     {
      "j": 7,
@@ -590,8 +602,8 @@
      "poule": 3,
      "clt": 1,
      "equipe": "CHELLES TT 2",
-     "pts": 14,
-     "joue": 5,
+     "pts": 17,
+     "joue": 6,
      "numero": "08770237",
      "dept": "77"
     },
@@ -599,62 +611,62 @@
      "poule": 3,
      "clt": 2,
      "equipe": "CHILLY-MORANGIS CTT 3",
-     "pts": 13,
-     "joue": 5,
+     "pts": 16,
+     "joue": 6,
      "numero": "08910918",
      "dept": "91"
     },
     {
      "poule": 3,
      "clt": 3,
-     "equipe": "BUSSY SAINT GEORGES CTT 1",
-     "pts": 12,
-     "joue": 5,
-     "numero": "08771398",
-     "dept": "77"
-    },
-    {
-     "poule": 3,
-     "clt": 4,
      "equipe": "PALAISEAU 5",
-     "pts": 11,
-     "joue": 5,
+     "pts": 14,
+     "joue": 6,
      "numero": "08910042",
      "dept": "91"
     },
     {
      "poule": 3,
+     "clt": 4,
+     "equipe": "BUSSY SAINT GEORGES CTT 1",
+     "pts": 13,
+     "joue": 6,
+     "numero": "08771398",
+     "dept": "77"
+    },
+    {
+     "poule": 3,
      "clt": 5,
      "equipe": "SAINT REMY TT 1",
-     "pts": 9,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08780674",
      "dept": "78"
     },
     {
      "poule": 3,
      "clt": 6,
-     "equipe": "ACHERES CLOC 1",
-     "pts": 8,
-     "joue": 5,
-     "numero": "08780935",
-     "dept": "78"
-    },
-    {
-     "poule": 3,
-     "clt": 7,
      "equipe": "LA FERTE ALAIS 1",
-     "pts": 8,
-     "joue": 5,
+     "pts": 9,
+     "joue": 6,
      "numero": "08911161",
      "dept": "91"
     },
     {
      "poule": 3,
+     "clt": 7,
+     "equipe": "ACHERES CLOC 1",
+     "pts": 9,
+     "joue": 6,
+     "numero": "08780935",
+     "dept": "78"
+    },
+    {
+     "poule": 3,
      "clt": 8,
      "equipe": "SAINT-DENIS TT93 5",
-     "pts": 5,
-     "joue": 5,
+     "pts": 6,
+     "joue": 6,
      "numero": "08931466",
      "dept": "93"
     }
@@ -824,25 +836,33 @@
      "j": 6,
      "a": "ACHERES CLOC 1",
      "b": "CHELLES TT 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 4,
+     "wb": 10
     },
     {
      "j": 6,
      "a": "CHILLY-MORANGIS CTT 3",
      "b": "BUSSY SAINT GEORGES CTT 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 9,
+     "wb": 5
     },
     {
      "j": 6,
      "a": "LA FERTE ALAIS 1",
      "b": "SAINT REMY TT 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 6,
+     "wb": 8
     },
     {
      "j": 6,
      "a": "SAINT-DENIS TT93 5",
      "b": "PALAISEAU 5",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 4,
+     "wb": 10
     },
     {
      "j": 7,
@@ -878,8 +898,8 @@
      "poule": 4,
      "clt": 1,
      "equipe": "MAISONS-ALFORT TT 3",
-     "pts": 14,
-     "joue": 5,
+     "pts": 17,
+     "joue": 6,
      "numero": "08940033",
      "dept": "94"
     },
@@ -887,35 +907,35 @@
      "poule": 4,
      "clt": 2,
      "equipe": "PANTIN CTT 1",
-     "pts": 12,
-     "joue": 5,
+     "pts": 15,
+     "joue": 6,
      "numero": "08931468",
      "dept": "93"
     },
     {
      "poule": 4,
      "clt": 3,
-     "equipe": "PARIS SP20 TT 3",
-     "pts": 12,
-     "joue": 5,
-     "numero": "08751061",
-     "dept": "75"
-    },
-    {
-     "poule": 4,
-     "clt": 4,
      "equipe": "NOISY LE GRAND 6",
-     "pts": 11,
-     "joue": 5,
+     "pts": 13,
+     "joue": 6,
      "numero": "08930610",
      "dept": "93"
     },
     {
      "poule": 4,
+     "clt": 4,
+     "equipe": "PARIS SP20 TT 3",
+     "pts": 13,
+     "joue": 6,
+     "numero": "08751061",
+     "dept": "75"
+    },
+    {
+     "poule": 4,
      "clt": 5,
      "equipe": "OZOIR AP 1",
-     "pts": 9,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08771236",
      "dept": "77"
     },
@@ -923,28 +943,28 @@
      "poule": 4,
      "clt": 6,
      "equipe": "ADAMOIS TT 1",
-     "pts": 9,
-     "joue": 5,
+     "pts": 10,
+     "joue": 6,
      "numero": "08951458",
      "dept": "95"
     },
     {
      "poule": 4,
      "clt": 7,
-     "equipe": "ESP REUILLY 4",
-     "pts": 7,
-     "joue": 5,
-     "numero": "08750074",
-     "dept": "75"
+     "equipe": "ELANCOURT CTT 5",
+     "pts": 8,
+     "joue": 6,
+     "numero": "08780496",
+     "dept": "78"
     },
     {
      "poule": 4,
      "clt": 8,
-     "equipe": "ELANCOURT CTT 5",
-     "pts": 6,
-     "joue": 5,
-     "numero": "08780496",
-     "dept": "78"
+     "equipe": "ESP REUILLY 4",
+     "pts": 8,
+     "joue": 6,
+     "numero": "08750074",
+     "dept": "75"
     }
    ],
    "rencontres": [
@@ -1112,25 +1132,33 @@
      "j": 6,
      "a": "NOISY LE GRAND 6",
      "b": "ELANCOURT CTT 5",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 7,
+     "wb": 7
     },
     {
      "j": 6,
      "a": "PARIS SP20 TT 3",
      "b": "PANTIN CTT 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 5,
+     "wb": 9
     },
     {
      "j": 6,
      "a": "OZOIR AP 1",
      "b": "ADAMOIS TT 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 9,
+     "wb": 5
     },
     {
      "j": 6,
      "a": "ESP REUILLY 4",
      "b": "MAISONS-ALFORT TT 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 0,
+     "wb": 14
     },
     {
      "j": 7,
@@ -1165,24 +1193,33 @@
     {
      "poule": 5,
      "clt": 1,
-     "equipe": "PALAISEAU US 4",
-     "pts": 14,
-     "joue": 5,
-     "numero": "08910042",
-     "dept": "91"
-    },
-    {
-     "poule": 5,
-     "clt": 1,
      "equipe": "CRETEIL USTT 1",
-     "pts": 14,
-     "joue": 5,
+     "pts": 17,
+     "joue": 6,
      "numero": "08940655",
      "dept": "94"
     },
     {
      "poule": 5,
+     "clt": 2,
+     "equipe": "PALAISEAU US 4",
+     "pts": 15,
+     "joue": 6,
+     "numero": "08910042",
+     "dept": "91"
+    },
+    {
+     "poule": 5,
      "clt": 3,
+     "equipe": "TRIEL TT 3",
+     "pts": 13,
+     "joue": 6,
+     "numero": "08781471",
+     "dept": "78"
+    },
+    {
+     "poule": 5,
+     "clt": 4,
      "equipe": "CHESNAY 78 AS 5",
      "pts": 12,
      "joue": 5,
@@ -1191,7 +1228,16 @@
     },
     {
      "poule": 5,
-     "clt": 4,
+     "clt": 5,
+     "equipe": "HERBLAY ASTT 5",
+     "pts": 11,
+     "joue": 6,
+     "numero": "08950479",
+     "dept": "95"
+    },
+    {
+     "poule": 5,
+     "clt": 6,
      "equipe": "SAINT REMY TT 2",
      "pts": 10,
      "joue": 5,
@@ -1200,28 +1246,10 @@
     },
     {
      "poule": 5,
-     "clt": 5,
-     "equipe": "TRIEL TT 3",
-     "pts": 10,
-     "joue": 5,
-     "numero": "08781471",
-     "dept": "78"
-    },
-    {
-     "poule": 5,
-     "clt": 6,
-     "equipe": "HERBLAY ASTT 5",
-     "pts": 8,
-     "joue": 5,
-     "numero": "08950479",
-     "dept": "95"
-    },
-    {
-     "poule": 5,
      "clt": 7,
      "equipe": "KREMLIN BICETRE US 2",
-     "pts": 7,
-     "joue": 5,
+     "pts": 8,
+     "joue": 6,
      "numero": "08940975",
      "dept": "94"
     },
@@ -1229,8 +1257,8 @@
      "poule": 5,
      "clt": 8,
      "equipe": "VERRIERES TU 1",
-     "pts": 5,
-     "joue": 5,
+     "pts": 6,
+     "joue": 6,
      "numero": "08911206",
      "dept": "91"
     }
@@ -1400,13 +1428,17 @@
      "j": 6,
      "a": "KREMLIN BICETRE US 2",
      "b": "HERBLAY ASTT 5",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 6,
+     "wb": 8
     },
     {
      "j": 6,
      "a": "TRIEL TT 3",
      "b": "VERRIERES TU 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 9,
+     "wb": 5
     },
     {
      "j": 6,
@@ -1418,7 +1450,9 @@
      "j": 6,
      "a": "CRETEIL USTT 1",
      "b": "PALAISEAU US 4",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 13,
+     "wb": 1
     },
     {
      "j": 7,
@@ -1454,8 +1488,8 @@
      "poule": 6,
      "clt": 1,
      "equipe": "ERMONT-PLESSIS 2",
-     "pts": 14,
-     "joue": 5,
+     "pts": 17,
+     "joue": 6,
      "numero": "08951411",
      "dept": "95"
     },
@@ -1463,8 +1497,8 @@
      "poule": 6,
      "clt": 2,
      "equipe": "EAUBONNE CMS 3",
-     "pts": 14,
-     "joue": 5,
+     "pts": 17,
+     "joue": 6,
      "numero": "08950978",
      "dept": "95"
     },
@@ -1472,8 +1506,8 @@
      "poule": 6,
      "clt": 3,
      "equipe": "LEVALLOIS SPORT 9",
-     "pts": 11,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08921458",
      "dept": "92"
     },
@@ -1481,44 +1515,44 @@
      "poule": 6,
      "clt": 4,
      "equipe": "ORMESSON US 24",
-     "pts": 11,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08940894",
      "dept": "94"
     },
     {
      "poule": 6,
      "clt": 5,
-     "equipe": "FRESNES AAS 1",
-     "pts": 9,
-     "joue": 5,
-     "numero": "08940012",
-     "dept": "94"
-    },
-    {
-     "poule": 6,
-     "clt": 6,
      "equipe": "VINCENNOIS TT 3",
-     "pts": 9,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08940096",
      "dept": "94"
     },
     {
      "poule": 6,
-     "clt": 7,
+     "clt": 6,
      "equipe": "LIVRY-GARGAN EP 2",
-     "pts": 7,
-     "joue": 5,
+     "pts": 10,
+     "joue": 6,
      "numero": "08930430",
      "dept": "93"
     },
     {
      "poule": 6,
+     "clt": 7,
+     "equipe": "FRESNES AAS 1",
+     "pts": 10,
+     "joue": 6,
+     "numero": "08940012",
+     "dept": "94"
+    },
+    {
+     "poule": 6,
      "clt": 8,
      "equipe": "ROISSY TT US 2",
-     "pts": 5,
-     "joue": 5,
+     "pts": 6,
+     "joue": 6,
      "numero": "08770408",
      "dept": "77"
     }
@@ -1688,25 +1722,33 @@
      "j": 6,
      "a": "FRESNES AAS 1",
      "b": "EAUBONNE CMS 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 2,
+     "wb": 12
     },
     {
      "j": 6,
      "a": "ROISSY TT US 2",
      "b": "LIVRY-GARGAN EP 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 14,
+     "wb": 24
     },
     {
      "j": 6,
      "a": "ERMONT-PLESSIS 2",
      "b": "ORMESSON US 24",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 10,
+     "wb": 4
     },
     {
      "j": 6,
      "a": "VINCENNOIS TT 3",
      "b": "LEVALLOIS SPORT 9",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 8,
+     "wb": 6
     },
     {
      "j": 7,
@@ -1742,62 +1784,62 @@
      "poule": 7,
      "clt": 1,
      "equipe": "PARIS 13 TT 4",
-     "pts": 15,
-     "joue": 5,
+     "pts": 18,
+     "joue": 6,
      "numero": "08751163",
      "dept": "75"
     },
     {
      "poule": 7,
      "clt": 2,
-     "equipe": "MALAKOFF USM 3",
-     "pts": 12,
-     "joue": 5,
-     "numero": "08920018",
-     "dept": "92"
-    },
-    {
-     "poule": 7,
-     "clt": 3,
      "equipe": "POISSY USC 2",
-     "pts": 11,
-     "joue": 5,
+     "pts": 14,
+     "joue": 6,
      "numero": "08780108",
      "dept": "78"
     },
     {
      "poule": 7,
+     "clt": 3,
+     "equipe": "MALAKOFF USM 3",
+     "pts": 13,
+     "joue": 6,
+     "numero": "08920018",
+     "dept": "92"
+    },
+    {
+     "poule": 7,
      "clt": 4,
-     "equipe": "NOISY LE GRAND CSTT 7",
-     "pts": 10,
-     "joue": 5,
-     "numero": "08930610",
-     "dept": "93"
-    },
-    {
-     "poule": 7,
-     "clt": 5,
-     "equipe": "COMBS SENART TT 4",
-     "pts": 10,
-     "joue": 5,
-     "numero": "08770426",
-     "dept": "77"
-    },
-    {
-     "poule": 7,
-     "clt": 6,
      "equipe": "HERBLAY ASTT 7",
-     "pts": 8,
-     "joue": 5,
+     "pts": 11,
+     "joue": 6,
      "numero": "08950479",
      "dept": "95"
     },
     {
      "poule": 7,
+     "clt": 5,
+     "equipe": "NOISY LE GRAND CSTT 7",
+     "pts": 11,
+     "joue": 6,
+     "numero": "08930610",
+     "dept": "93"
+    },
+    {
+     "poule": 7,
+     "clt": 6,
+     "equipe": "COMBS SENART TT 4",
+     "pts": 11,
+     "joue": 6,
+     "numero": "08770426",
+     "dept": "77"
+    },
+    {
+     "poule": 7,
      "clt": 7,
      "equipe": "CHATENAY ASVTT 1",
-     "pts": 8,
-     "joue": 5,
+     "pts": 11,
+     "joue": 6,
      "numero": "08920063",
      "dept": "92"
     },
@@ -1805,8 +1847,8 @@
      "poule": 7,
      "clt": 8,
      "equipe": "BREVANNAISE AS 2",
-     "pts": 6,
-     "joue": 5,
+     "pts": 7,
+     "joue": 6,
      "numero": "08940866",
      "dept": "94"
     }
@@ -1976,25 +2018,33 @@
      "j": 6,
      "a": "NOISY LE GRAND CSTT 7",
      "b": "HERBLAY ASTT 7",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 5,
+     "wb": 9
     },
     {
      "j": 6,
      "a": "BREVANNAISE AS 2",
      "b": "CHATENAY ASVTT 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 4,
+     "wb": 10
     },
     {
      "j": 6,
      "a": "POISSY USC 2",
      "b": "MALAKOFF USM 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 24,
+     "wb": 15
     },
     {
      "j": 6,
      "a": "COMBS SENART TT 4",
      "b": "PARIS 13 TT 4",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 2,
+     "wb": 12
     },
     {
      "j": 7,
@@ -2038,6 +2088,15 @@
     {
      "poule": 8,
      "clt": 2,
+     "equipe": "PARIS 13 TT 5",
+     "pts": 15,
+     "joue": 6,
+     "numero": "08751163",
+     "dept": "75"
+    },
+    {
+     "poule": 8,
+     "clt": 3,
      "equipe": "NEUILLY ASPN 4",
      "pts": 13,
      "joue": 5,
@@ -2046,55 +2105,46 @@
     },
     {
      "poule": 8,
-     "clt": 3,
-     "equipe": "PARIS 13 TT 5",
-     "pts": 12,
-     "joue": 5,
-     "numero": "08751163",
-     "dept": "75"
-    },
-    {
-     "poule": 8,
      "clt": 4,
      "equipe": "MERY 1",
-     "pts": 10,
-     "joue": 5,
+     "pts": 13,
+     "joue": 6,
      "numero": "08951312",
      "dept": "95"
     },
     {
      "poule": 8,
      "clt": 5,
-     "equipe": "ANTONY SPORT TT 3",
-     "pts": 9,
-     "joue": 5,
-     "numero": "08920031",
-     "dept": "92"
+     "equipe": "MONTESSON TT 2",
+     "pts": 10,
+     "joue": 6,
+     "numero": "08781017",
+     "dept": "78"
     },
     {
      "poule": 8,
      "clt": 6,
      "equipe": "HERBLAY ASTT 6",
-     "pts": 9,
-     "joue": 5,
+     "pts": 10,
+     "joue": 6,
      "numero": "08950479",
      "dept": "95"
     },
     {
      "poule": 8,
      "clt": 7,
-     "equipe": "MONTESSON TT 2",
-     "pts": 7,
-     "joue": 5,
-     "numero": "08781017",
-     "dept": "78"
+     "equipe": "ANTONY SPORT TT 3",
+     "pts": 10,
+     "joue": 6,
+     "numero": "08920031",
+     "dept": "92"
     },
     {
      "poule": 8,
      "clt": 8,
      "equipe": "JUMP 5",
-     "pts": 5,
-     "joue": 5,
+     "pts": 6,
+     "joue": 6,
      "numero": "08750120",
      "dept": "75"
     }
@@ -2264,7 +2314,9 @@
      "j": 6,
      "a": "MERY 1",
      "b": "HERBLAY ASTT 6",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 8,
+     "wb": 6
     },
     {
      "j": 6,
@@ -2276,13 +2328,17 @@
      "j": 6,
      "a": "MONTESSON TT 2",
      "b": "ANTONY SPORT TT 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 14,
+     "wb": 0
     },
     {
      "j": 6,
      "a": "JUMP 5",
      "b": "PARIS 13 TT 5",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 3,
+     "wb": 11
     },
     {
      "j": 7,
@@ -2318,8 +2374,8 @@
      "poule": 9,
      "clt": 1,
      "equipe": "VILLEMOMBLE SP 2",
-     "pts": 15,
-     "joue": 5,
+     "pts": 18,
+     "joue": 6,
      "numero": "08930113",
      "dept": "93"
     },
@@ -2327,8 +2383,8 @@
      "poule": 9,
      "clt": 2,
      "equipe": "DOMONT TT 1",
-     "pts": 13,
-     "joue": 5,
+     "pts": 14,
+     "joue": 6,
      "numero": "08950262",
      "dept": "95"
     },
@@ -2336,8 +2392,8 @@
      "poule": 9,
      "clt": 3,
      "equipe": "CORBEIL-ESSONNES AS 1",
-     "pts": 12,
-     "joue": 5,
+     "pts": 13,
+     "joue": 6,
      "numero": "08910402",
      "dept": "91"
     },
@@ -2354,8 +2410,8 @@
      "poule": 9,
      "clt": 5,
      "equipe": "PARIS IX ATT 4",
-     "pts": 9,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08751124",
      "dept": "75"
     },
@@ -2363,8 +2419,8 @@
      "poule": 9,
      "clt": 6,
      "equipe": "BONDOUFLE DUCKS 3",
-     "pts": 7,
-     "joue": 5,
+     "pts": 10,
+     "joue": 6,
      "numero": "08910667",
      "dept": "91"
     },
@@ -2381,8 +2437,8 @@
      "poule": 9,
      "clt": 8,
      "equipe": "COMBS SENART TT 3",
-     "pts": 5,
-     "joue": 5,
+     "pts": 6,
+     "joue": 6,
      "numero": "08770426",
      "dept": "77"
     }
@@ -2552,19 +2608,25 @@
      "j": 6,
      "a": "CORBEIL-ESSONNES AS 1",
      "b": "VILLEMOMBLE SP 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 4,
+     "wb": 10
     },
     {
      "j": 6,
      "a": "DOMONT TT 1",
      "b": "PARIS IX ATT 4",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 5,
+     "wb": 9
     },
     {
      "j": 6,
      "a": "BONDOUFLE DUCKS 3",
      "b": "COMBS SENART TT 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 22,
+     "wb": 18
     },
     {
      "j": 6,
@@ -2606,8 +2668,8 @@
      "poule": 10,
      "clt": 1,
      "equipe": "COMBS SENART TT 5",
-     "pts": 15,
-     "joue": 5,
+     "pts": 17,
+     "joue": 6,
      "numero": "08770426",
      "dept": "77"
     },
@@ -2615,8 +2677,8 @@
      "poule": 10,
      "clt": 2,
      "equipe": "VILLECRESNES ALTT 3",
-     "pts": 13,
-     "joue": 5,
+     "pts": 15,
+     "joue": 6,
      "numero": "08940458",
      "dept": "94"
     },
@@ -2624,35 +2686,35 @@
      "poule": 10,
      "clt": 3,
      "equipe": "JOSASSIEN TT 2",
-     "pts": 10,
-     "joue": 5,
+     "pts": 13,
+     "joue": 6,
      "numero": "08780440",
      "dept": "78"
     },
     {
      "poule": 10,
      "clt": 4,
-     "equipe": "AUBERGENVILLE C 1",
-     "pts": 9,
-     "joue": 5,
-     "numero": "08780401",
-     "dept": "78"
-    },
-    {
-     "poule": 10,
-     "clt": 5,
      "equipe": "LAGNY SMTT 2",
-     "pts": 9,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08770166",
      "dept": "77"
     },
     {
      "poule": 10,
+     "clt": 5,
+     "equipe": "AUBERGENVILLE C 1",
+     "pts": 10,
+     "joue": 6,
+     "numero": "08780401",
+     "dept": "78"
+    },
+    {
+     "poule": 10,
      "clt": 6,
      "equipe": "FONTENAY USTT 6",
-     "pts": 9,
-     "joue": 5,
+     "pts": 10,
+     "joue": 6,
      "numero": "08940073",
      "dept": "94"
     },
@@ -2840,19 +2902,25 @@
      "j": 6,
      "a": "COMBS SENART TT 5",
      "b": "VILLECRESNES ALTT 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 7,
+     "wb": 7
     },
     {
      "j": 6,
      "a": "LAGNY SMTT 2",
      "b": "FONTENAY USTT 6",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 9,
+     "wb": 5
     },
     {
      "j": 6,
      "a": "JOSASSIEN TT 2",
      "b": "AUBERGENVILLE C 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 12,
+     "wb": 2
     },
     {
      "j": 6,
@@ -2893,24 +2961,33 @@
     {
      "poule": 11,
      "clt": 1,
-     "equipe": "AP 17 2",
-     "pts": 14,
-     "joue": 5,
-     "numero": "08751177",
-     "dept": "75"
-    },
-    {
-     "poule": 11,
-     "clt": 2,
      "equipe": "ES VITRY 2",
-     "pts": 14,
-     "joue": 5,
+     "pts": 17,
+     "joue": 6,
      "numero": "08940448",
      "dept": "94"
     },
     {
      "poule": 11,
+     "clt": 2,
+     "equipe": "AP 17 2",
+     "pts": 15,
+     "joue": 6,
+     "numero": "08751177",
+     "dept": "75"
+    },
+    {
+     "poule": 11,
      "clt": 3,
+     "equipe": "CHILLY-MORANGIS CTT 4",
+     "pts": 13,
+     "joue": 6,
+     "numero": "08910918",
+     "dept": "91"
+    },
+    {
+     "poule": 11,
+     "clt": 4,
      "equipe": "CPS 10eme 1",
      "pts": 11,
      "joue": 5,
@@ -2919,37 +2996,28 @@
     },
     {
      "poule": 11,
-     "clt": 4,
-     "equipe": "CHILLY-MORANGIS CTT 4",
-     "pts": 10,
-     "joue": 5,
-     "numero": "08910918",
-     "dept": "91"
-    },
-    {
-     "poule": 11,
      "clt": 5,
-     "equipe": "PARIS IX ATT 3",
-     "pts": 9,
-     "joue": 5,
-     "numero": "08751124",
-     "dept": "75"
-    },
-    {
-     "poule": 11,
-     "clt": 6,
      "equipe": "EZANVILLE 3",
-     "pts": 8,
-     "joue": 5,
+     "pts": 10,
+     "joue": 6,
      "numero": "08950481",
      "dept": "95"
     },
     {
      "poule": 11,
+     "clt": 6,
+     "equipe": "PARIS IX ATT 3",
+     "pts": 10,
+     "joue": 6,
+     "numero": "08751124",
+     "dept": "75"
+    },
+    {
+     "poule": 11,
      "clt": 7,
      "equipe": "DRANCY JA 3",
-     "pts": 7,
-     "joue": 5,
+     "pts": 9,
+     "joue": 6,
      "numero": "08931057",
      "dept": "93"
     },
@@ -3128,13 +3196,17 @@
      "j": 6,
      "a": "ES VITRY 2",
      "b": "AP 17 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 10,
+     "wb": 4
     },
     {
      "j": 6,
      "a": "CHILLY-MORANGIS CTT 4",
      "b": "PARIS IX ATT 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 11,
+     "wb": 3
     },
     {
      "j": 6,
@@ -3146,7 +3218,9 @@
      "j": 6,
      "a": "DRANCY JA 3",
      "b": "EZANVILLE 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 7,
+     "wb": 7
     },
     {
      "j": 7,
@@ -3182,8 +3256,8 @@
      "poule": 12,
      "clt": 1,
      "equipe": "ESSARTS AGSE 1",
-     "pts": 15,
-     "joue": 5,
+     "pts": 18,
+     "joue": 6,
      "numero": "08781266",
      "dept": "78"
     },
@@ -3191,8 +3265,8 @@
      "poule": 12,
      "clt": 2,
      "equipe": "LIVRY-GARGAN EP 1",
-     "pts": 11,
-     "joue": 5,
+     "pts": 14,
+     "joue": 6,
      "numero": "08930430",
      "dept": "93"
     },
@@ -3200,44 +3274,44 @@
      "poule": 12,
      "clt": 3,
      "equipe": "SAINT MAUR VGA US 3",
-     "pts": 11,
-     "joue": 5,
+     "pts": 14,
+     "joue": 6,
      "numero": "08940976",
      "dept": "94"
     },
     {
      "poule": 12,
      "clt": 4,
-     "equipe": "LOGNES EP 8",
-     "pts": 9,
-     "joue": 5,
-     "numero": "08771184",
-     "dept": "77"
+     "equipe": "PONTOISE-CERGY AS 3",
+     "pts": 12,
+     "joue": 6,
+     "numero": "08950330",
+     "dept": "95"
     },
     {
      "poule": 12,
      "clt": 5,
      "equipe": "DRANCY JA 4",
-     "pts": 9,
-     "joue": 5,
+     "pts": 10,
+     "joue": 6,
      "numero": "08931057",
      "dept": "93"
     },
     {
      "poule": 12,
      "clt": 6,
-     "equipe": "PONTOISE-CERGY AS 3",
-     "pts": 9,
-     "joue": 5,
-     "numero": "08950330",
-     "dept": "95"
+     "equipe": "LOGNES EP 8",
+     "pts": 10,
+     "joue": 6,
+     "numero": "08771184",
+     "dept": "77"
     },
     {
      "poule": 12,
      "clt": 7,
      "equipe": "TRIEL TT 2",
-     "pts": 8,
-     "joue": 5,
+     "pts": 9,
+     "joue": 6,
      "numero": "08781471",
      "dept": "78"
     },
@@ -3245,8 +3319,8 @@
      "poule": 12,
      "clt": 8,
      "equipe": "ATHIS MONS  1",
-     "pts": 8,
-     "joue": 5,
+     "pts": 9,
+     "joue": 6,
      "numero": "08910102",
      "dept": "91"
     }
@@ -3416,25 +3490,33 @@
      "j": 6,
      "a": "ATHIS MONS  1",
      "b": "ESSARTS AGSE 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 5,
+     "wb": 9
     },
     {
      "j": 6,
      "a": "TRIEL TT 2",
      "b": "SAINT MAUR VGA US 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 6,
+     "wb": 8
     },
     {
      "j": 6,
      "a": "LIVRY-GARGAN EP 1",
      "b": "LOGNES EP 8",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 12,
+     "wb": 2
     },
     {
      "j": 6,
      "a": "DRANCY JA 4",
      "b": "PONTOISE-CERGY AS 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 4,
+     "wb": 10
     },
     {
      "j": 7,
@@ -3470,8 +3552,8 @@
      "poule": 13,
      "clt": 1,
      "equipe": "MENUCOURT 2",
-     "pts": 15,
-     "joue": 5,
+     "pts": 18,
+     "joue": 6,
      "numero": "08951449",
      "dept": "95"
     },
@@ -3479,35 +3561,35 @@
      "poule": 13,
      "clt": 2,
      "equipe": "PARIS SP20 TT 2",
-     "pts": 13,
-     "joue": 5,
+     "pts": 16,
+     "joue": 6,
      "numero": "08751061",
      "dept": "75"
     },
     {
      "poule": 13,
      "clt": 3,
-     "equipe": "CHATOU CROISSY 1",
-     "pts": 12,
-     "joue": 5,
-     "numero": "08781473",
+     "equipe": "POISSY USC 1",
+     "pts": 15,
+     "joue": 6,
+     "numero": "08780108",
      "dept": "78"
     },
     {
      "poule": 13,
      "clt": 4,
-     "equipe": "POISSY USC 1",
-     "pts": 12,
-     "joue": 5,
-     "numero": "08780108",
+     "equipe": "CHATOU CROISSY 1",
+     "pts": 13,
+     "joue": 6,
+     "numero": "08781473",
      "dept": "78"
     },
     {
      "poule": 13,
      "clt": 5,
      "equipe": "CRETEIL USTT 2",
-     "pts": 9,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08940655",
      "dept": "94"
     },
@@ -3515,8 +3597,8 @@
      "poule": 13,
      "clt": 6,
      "equipe": "CHATILLON TTM 3",
-     "pts": 8,
-     "joue": 5,
+     "pts": 9,
+     "joue": 6,
      "numero": "08920151",
      "dept": "92"
     },
@@ -3524,8 +3606,8 @@
      "poule": 13,
      "clt": 7,
      "equipe": "SAVIGNY SO PING 2",
-     "pts": 6,
-     "joue": 5,
+     "pts": 7,
+     "joue": 6,
      "numero": "08910310",
      "dept": "91"
     },
@@ -3533,8 +3615,8 @@
      "poule": 13,
      "clt": 8,
      "equipe": "CSMF PARIS TT 2",
-     "pts": 4,
-     "joue": 5,
+     "pts": 5,
+     "joue": 6,
      "numero": "08750007",
      "dept": "75"
     }
@@ -3704,25 +3786,33 @@
      "j": 6,
      "a": "CSMF PARIS TT 2",
      "b": "MENUCOURT 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 4,
+     "wb": 10
     },
     {
      "j": 6,
      "a": "PARIS SP20 TT 2",
      "b": "CHATOU CROISSY 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 13,
+     "wb": 1
     },
     {
      "j": 6,
      "a": "POISSY USC 1",
      "b": "SAVIGNY SO PING 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 11,
+     "wb": 3
     },
     {
      "j": 6,
      "a": "CRETEIL USTT 2",
      "b": "CHATILLON TTM 3",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 8,
+     "wb": 6
     },
     {
      "j": 7,
@@ -3758,14 +3848,23 @@
      "poule": 14,
      "clt": 1,
      "equipe": "RUEIL ATHLETIC 4",
-     "pts": 14,
-     "joue": 5,
+     "pts": 15,
+     "joue": 6,
      "numero": "08920309",
      "dept": "92"
     },
     {
      "poule": 14,
      "clt": 2,
+     "equipe": "STAINS ES-PIERREFITTE AS 2",
+     "pts": 14,
+     "joue": 6,
+     "numero": "08931032",
+     "dept": "93"
+    },
+    {
+     "poule": 14,
+     "clt": 3,
      "equipe": "NEUILLY S/M TT 1",
      "pts": 12,
      "joue": 5,
@@ -3774,39 +3873,30 @@
     },
     {
      "poule": 14,
-     "clt": 3,
-     "equipe": "STAINS ES-PIERREFITTE AS 2",
-     "pts": 11,
-     "joue": 5,
-     "numero": "08931032",
+     "clt": 4,
+     "equipe": "SAINT DENIS TT93 4",
+     "pts": 12,
+     "joue": 6,
+     "numero": "08931466",
      "dept": "93"
     },
     {
      "poule": 14,
-     "clt": 4,
+     "clt": 5,
      "equipe": "CHARENTON TT 4",
-     "pts": 10,
-     "joue": 5,
+     "pts": 11,
+     "joue": 6,
      "numero": "08940052",
      "dept": "94"
     },
     {
      "poule": 14,
-     "clt": 5,
+     "clt": 6,
      "equipe": "CHESNAY 78 AS 6",
      "pts": 9,
      "joue": 5,
      "numero": "08780080",
      "dept": "78"
-    },
-    {
-     "poule": 14,
-     "clt": 6,
-     "equipe": "SAINT DENIS TT93 4",
-     "pts": 9,
-     "joue": 5,
-     "numero": "08931466",
-     "dept": "93"
     },
     {
      "poule": 14,
@@ -3998,7 +4088,9 @@
      "j": 6,
      "a": "CHARENTON TT 4",
      "b": "STAINS ES-PIERREFITTE AS 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 6,
+     "wb": 8
     },
     {
      "j": 6,
@@ -4010,7 +4102,9 @@
      "j": 6,
      "a": "SAINT DENIS TT93 4",
      "b": "RUEIL ATHLETIC 4",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 9,
+     "wb": 5
     },
     {
      "j": 7,
@@ -4046,8 +4140,8 @@
      "poule": 15,
      "clt": 1,
      "equipe": "CHARENTON TT 3",
-     "pts": 15,
-     "joue": 5,
+     "pts": 18,
+     "joue": 6,
      "numero": "08940052",
      "dept": "94"
     },
@@ -4055,8 +4149,8 @@
      "poule": 15,
      "clt": 2,
      "equipe": "ROMAINVILLOIS TT 1",
-     "pts": 13,
-     "joue": 5,
+     "pts": 14,
+     "joue": 6,
      "numero": "08930148",
      "dept": "93"
     },
@@ -4064,28 +4158,28 @@
      "poule": 15,
      "clt": 3,
      "equipe": "SAINT GRATIEN 2",
-     "pts": 11,
-     "joue": 5,
+     "pts": 12,
+     "joue": 6,
      "numero": "08950083",
      "dept": "95"
     },
     {
      "poule": 15,
      "clt": 4,
+     "equipe": "COURBEVOIE STT 7",
+     "pts": 12,
+     "joue": 6,
+     "numero": "08920025",
+     "dept": "92"
+    },
+    {
+     "poule": 15,
+     "clt": 5,
      "equipe": "LIMAY ALJ 1",
      "pts": 10,
      "joue": 5,
      "numero": "08780002",
      "dept": "78"
-    },
-    {
-     "poule": 15,
-     "clt": 5,
-     "equipe": "COURBEVOIE STT 7",
-     "pts": 9,
-     "joue": 5,
-     "numero": "08920025",
-     "dept": "92"
     },
     {
      "poule": 15,
@@ -4286,13 +4380,17 @@
      "j": 6,
      "a": "CHARENTON TT 3",
      "b": "ROMAINVILLOIS TT 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 8,
+     "wb": 6
     },
     {
      "j": 6,
      "a": "COURBEVOIE STT 7",
      "b": "SAINT GRATIEN 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 9,
+     "wb": 5
     },
     {
      "j": 6,
@@ -4351,20 +4449,20 @@
     {
      "poule": 16,
      "clt": 3,
-     "equipe": "SAINTE GENEVIEVE 2",
-     "pts": 12,
-     "joue": 5,
-     "numero": "08910876",
-     "dept": "91"
+     "equipe": "ASNIERES TT 2",
+     "pts": 14,
+     "joue": 6,
+     "numero": "08920646",
+     "dept": "92"
     },
     {
      "poule": 16,
      "clt": 4,
-     "equipe": "ASNIERES TT 2",
-     "pts": 11,
-     "joue": 5,
-     "numero": "08920646",
-     "dept": "92"
+     "equipe": "SAINTE GENEVIEVE 2",
+     "pts": 13,
+     "joue": 6,
+     "numero": "08910876",
+     "dept": "91"
     },
     {
      "poule": 16,
@@ -4388,8 +4486,8 @@
      "poule": 16,
      "clt": 7,
      "equipe": "DRANCY JA 2",
-     "pts": 5,
-     "joue": 5,
+     "pts": 8,
+     "joue": 6,
      "numero": "08931057",
      "dept": "93"
     },
@@ -4397,8 +4495,8 @@
      "poule": 16,
      "clt": 8,
      "equipe": "CHARENTON TT 5",
-     "pts": 5,
-     "joue": 5,
+     "pts": 6,
+     "joue": 6,
      "numero": "08940052",
      "dept": "94"
     }
@@ -4580,13 +4678,17 @@
      "j": 6,
      "a": "ASNIERES TT 2",
      "b": "SAINTE GENEVIEVE 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 27,
+     "wb": 11
     },
     {
      "j": 6,
      "a": "DRANCY JA 2",
      "b": "CHARENTON TT 5",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 8,
+     "wb": 6
     },
     {
      "j": 7,
@@ -4631,15 +4733,19 @@
    [
     7,
     "CHATENAY ASVTT 1"
+   ],
+   [
+    8,
+    "ANTONY SPORT TT 3"
    ]
   ],
   "sixiemes": [
    [
     13,
     "CHATILLON TTM 3",
-    8
+    9
    ]
   ],
-  "estimation": 2.5
+  "estimation": 3.0
  }
 }
