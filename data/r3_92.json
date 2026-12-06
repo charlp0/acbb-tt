@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T23:05:42.335241+00:00",
+ "built": "2026-12-06T02:12:34.512092+00:00",
  "division": "L08_R3 Messieurs phase 1 Poule 1",
  "D1": "263434",
  "organisme": "16",
@@ -3872,8 +3872,8 @@
      "poule": 14,
      "clt": 3,
      "equipe": "NEUILLY S/M TT 1",
-     "pts": 12,
-     "joue": 5,
+     "pts": 13,
+     "joue": 6,
      "numero": "08930928",
      "dept": "93"
     },
@@ -3889,6 +3889,15 @@
     {
      "poule": 14,
      "clt": 5,
+     "equipe": "CPS 10eme 2",
+     "pts": 11,
+     "joue": 6,
+     "numero": "08751271",
+     "dept": "75"
+    },
+    {
+     "poule": 14,
+     "clt": 6,
      "equipe": "CHARENTON TT 4",
      "pts": 11,
      "joue": 6,
@@ -3897,21 +3906,12 @@
     },
     {
      "poule": 14,
-     "clt": 6,
+     "clt": 7,
      "equipe": "CHESNAY 78 AS 6",
      "pts": 9,
      "joue": 5,
      "numero": "08780080",
      "dept": "78"
-    },
-    {
-     "poule": 14,
-     "clt": 7,
-     "equipe": "CPS 10eme 2",
-     "pts": 8,
-     "joue": 5,
-     "numero": "08751271",
-     "dept": "75"
     },
     {
      "poule": 14,
@@ -4088,7 +4088,9 @@
      "j": 6,
      "a": "CPS 10eme 2",
      "b": "NEUILLY S/M TT 1",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 9,
+     "wb": 5
     },
     {
      "j": 6,
