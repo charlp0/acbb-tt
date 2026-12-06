@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T02:12:34.512092+00:00",
+ "built": "2026-12-06T15:54:38.342781+00:00",
  "division": "L08_R3 Messieurs phase 1 Poule 1",
  "D1": "263434",
  "organisme": "16",
@@ -1202,6 +1202,15 @@
     {
      "poule": 5,
      "clt": 2,
+     "equipe": "CHESNAY 78 AS 5",
+     "pts": 15,
+     "joue": 6,
+     "numero": "08780080",
+     "dept": "78"
+    },
+    {
+     "poule": 5,
+     "clt": 3,
      "equipe": "PALAISEAU US 4",
      "pts": 15,
      "joue": 6,
@@ -1210,20 +1219,11 @@
     },
     {
      "poule": 5,
-     "clt": 3,
+     "clt": 4,
      "equipe": "TRIEL TT 3",
      "pts": 13,
      "joue": 6,
      "numero": "08781471",
-     "dept": "78"
-    },
-    {
-     "poule": 5,
-     "clt": 4,
-     "equipe": "CHESNAY 78 AS 5",
-     "pts": 12,
-     "joue": 5,
-     "numero": "08780080",
      "dept": "78"
     },
     {
@@ -1239,8 +1239,8 @@
      "poule": 5,
      "clt": 6,
      "equipe": "SAINT REMY TT 2",
-     "pts": 10,
-     "joue": 5,
+     "pts": 11,
+     "joue": 6,
      "numero": "08780674",
      "dept": "78"
     },
@@ -1444,7 +1444,9 @@
      "j": 6,
      "a": "CHESNAY 78 AS 5",
      "b": "SAINT REMY TT 2",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 28,
+     "wb": 10
     },
     {
      "j": 6,
@@ -3908,8 +3910,8 @@
      "poule": 14,
      "clt": 7,
      "equipe": "CHESNAY 78 AS 6",
-     "pts": 9,
-     "joue": 5,
+     "pts": 10,
+     "joue": 6,
      "numero": "08780080",
      "dept": "78"
     },
@@ -3917,8 +3919,8 @@
      "poule": 14,
      "clt": 8,
      "equipe": "LOGNES EP 7",
-     "pts": 7,
-     "joue": 5,
+     "pts": 10,
+     "joue": 6,
      "numero": "08771184",
      "dept": "77"
     }
@@ -4104,7 +4106,9 @@
      "j": 6,
      "a": "CHESNAY 78 AS 6",
      "b": "LOGNES EP 7",
-     "date": "05/12/2026"
+     "date": "05/12/2026",
+     "wa": 6,
+     "wb": 8
     },
     {
      "j": 6,
